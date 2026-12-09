@@ -5,6 +5,7 @@
 ## Ссылки
 
 - Репозиторий проекта: https://github.com/yacody/ono-tebe-nado-ad
+- Опубликованный сайт: https://yacody.github.io/ono-tebe-nado-ad/
 
 ## Запуск
 
